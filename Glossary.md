@@ -4,6 +4,7 @@ Define any special terminology in the application domain (i.e., not programming 
 ## Glossary and Information 
 * **Rider:** Dude who be riding
 * **Driver:** Dude who be driving 
+* **Ride:** Consists of a Rider and a Driver, between a pickup location and a drop-off destination 
 * **Ride Request:** When a user requests a ride, they ... 
 * **Ride Offer:** When a driver accepts a ride, the rider will receive a Ride Offer
 
