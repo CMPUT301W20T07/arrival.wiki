@@ -1,5 +1,13 @@
 Welcome to the Arrival wiki!
 
+## Team Members
+* rkeele reillykeele
+* jbrownel JessBrownell
+* branchal jasonexus
+* radaa crazyloco4
+* nandoh deadpools-besty
+* moonian KeshineeM
+
 ### Project Part 2 Deliverable
 * [Product Backlog](https://github.com/CMPUT301W20T07/arrival/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences]()
