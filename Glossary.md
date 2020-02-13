@@ -23,9 +23,9 @@ Define any special terminology in the application domain (i.e., not programming 
 
 
 ### Competitors
-1. Uber [[Android|https://play.google.com/store/apps/details?id=com.ubercab&hl=en]] | IOS
-2. Lyft [[Android|https://play.google.com/store/apps/details?id=me.lyft.android&hl=en]] | IOS
-3. TappCar [[Android|https://play.google.com/store/apps/details?id=com.digitalfractal.app&hl=en]] | IOS
+1. Uber [[Android|https://play.google.com/store/apps/details?id=com.ubercab&hl=en]] | [[IOS|https://apps.apple.com/ca/app/uber/id368677368]]
+2. Lyft [[Android|https://play.google.com/store/apps/details?id=me.lyft.android&hl=en]] | [[IOS|https://apps.apple.com/ca/app/lyft/id529379082]]
+3. TappCar [[Android|https://play.google.com/store/apps/details?id=com.digitalfractal.app&hl=en]] | [[IOS|https://apps.apple.com/ca/app/tappcar/id1420618561]]
 
 ### License 
 Copyright (c) 2020 CMPUT301W20T07
