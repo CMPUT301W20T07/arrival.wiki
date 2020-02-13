@@ -1,7 +1,7 @@
-## Info
+### Info
 Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly state the open source license for your project.
 
-## Glossary and Information 
+### Glossary and Information 
 * **Rider:** Dude who be riding
 * **Driver:** Dude who be driving 
 * **Ride:** Consists of a Rider and a Driver, between a pickup location and a drop-off destination 
@@ -13,7 +13,7 @@ Define any special terminology in the application domain (i.e., not programming 
 1. Uber Android | IOS
 2. Lyft Android | IOS
 
-## License 
+### License 
 Copyright (c) 2020 CMPUT301W20T07
 
 Licensed under the Apache License, Version 2.0 (the "License");
