@@ -9,7 +9,7 @@ Define any special terminology in the application domain (i.e., not programming 
 * **Ride Offer:** When a driver accepts a ride, the rider will receive a Ride Offer
 * **QR Buck:** Imaginary 
 
-## Competitors
+### Competitors
 1. Uber Android | IOS
 2. Lyft Android | IOS
 
