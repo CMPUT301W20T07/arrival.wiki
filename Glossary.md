@@ -23,7 +23,7 @@ Define any special terminology in the application domain (i.e., not programming 
 
 
 ### Competitors
-1. Uber [Android]https://play.google.com/store/apps/details?id=com.ubercab&hl=en | IOS
+1. Uber [[Android|https://play.google.com/store/apps/details?id=com.ubercab&hl=en]] | IOS
 2. Lyft Android | IOS
 3. TappCar Android | IOS
 
