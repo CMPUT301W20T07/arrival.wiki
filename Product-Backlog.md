@@ -1,3 +1,5 @@
+An Issue for each user story has been created, highlighting a specific requirement and risk level. These Issues have been labelled as _Requirements_
+
 ### Requests
 * US 01.01.01: As a rider, I want to request rides between two locations.
 * US 01.02.01: As a rider, I want to see current requests I have open.
