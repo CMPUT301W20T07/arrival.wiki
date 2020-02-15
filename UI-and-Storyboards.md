@@ -5,7 +5,7 @@
 * **Sign In Page:** If the user opts to create a new account by choosing 'Sign up', it will take you to a new page where the user can account and contact information, as well as decide whether they want to create a driver or rider account. 
 * **Car Info Dialog:** When creating a driver account, the user will also be presented with a dialog box to enter information such as the make, model, year, color, and license plate of the vehicle they are registering with. 
 * **Rider Homepage:** Displays the local map with a maker at the Rider's current location. Contains a search bar and a list of location results. 
-* **Driver Homepage:** 
+* **Driver Homepage:** Displays the local map with a maker at the Driver's current location, as well as markers highlighting nearby Riders. 
 * **Enter Location:** If a location is selected, an estimated time, distance and payment are displayed for the ride between the Rider's current location and selected destination. From here, the user can choose to 'Request' a ride. 
 * **Driver Ride Details:** When a nearby Rider requests a ride, the Driver will receive a notification and the Rider's profile will be displayed, along with the ride information. The Driver can choose to accept or decline the request. 
 * **Assign Driver:** If a Driver accepts the Ride Request, the Rider will be notified and the Driver's profile will be displayed, to which the Rider can choose to accept or decline the Ride Offer. 
