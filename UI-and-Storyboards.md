@@ -9,10 +9,10 @@
 * **Enter Location:** If a location is selected, an estimated time, distance and payment are displayed for the ride between the Rider's current location and selected destination. From here, the user can choose to 'Request' a ride. 
 * **Driver Ride Details:** When a nearby Rider requests a ride, the Driver will receive a notification and the Rider's profile will be displayed, along with the ride information. The Driver can choose to accept or decline the request. 
 * **Assign Driver:** If a Driver accepts the Ride Request, the Rider will be notified and the Driver's profile will be displayed, to which the Rider can choose to accept or decline the Ride Offer. 
-* **Rider Waiting for Driver:** 
-* **Driver On Route to Rider:** 
-* **Rider On Route to Destination:** After pickup, the rider can see the planned route and estimated arrival time, as well as the total estimated distance and current length of ride. 
-* **Driver On Route to Destination:** 
+* **Rider Waiting for Driver:** After a Ride Offer has been accepted, the Driver's information, along with the estimated time until pickup, will be displayed at the bottom. The Rider has the option of cancelling the ride. 
+* **Driver On Route to Rider:** While travelling to the Rider for pickup, the Rider's information, along with the estimated distance and estimated time to pickup, will be displayed at the bottom. 
+* **Rider On Route to Destination:** After pickup, the Rider can see the planned route and estimated arrival time, as well as the total estimated distance and current length of ride. 
+* **Driver On Route to Destination:** After pickup, the Driver can see the planned route and estimated arrival time, as well as the total estimated distance and current length of ride.
 * **Rider Arrival at Destination:** After arrival, the estimated time will display as "Arrived" and the Rider will be prompted to 'Pay Now'.
 * **Driver Arrival at Destination:** After arrival, the estimated time will display as "Arrived" and the Driver will be prompted to 'Receive Payment'.
 * **Generate QR Code:** After pressing 'Pay Now' the app will generate and display a QR code to be scanned for payment. 
