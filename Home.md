@@ -1,13 +1,6 @@
 Welcome to the Arrival wiki!
 
 ## Team Members
-* rkeele reillykeele
-* jbrownel JessBrownell
-* branchal jasonexus
-* radaa crazyloco4
-* nandoh deadpools-besty
-* moonian KeshineeM
-
 | [![](https://avatars2.githubusercontent.com/u/54957139?s=460&v=4)](https://github.com/reillykeele) | [![](https://avatars0.githubusercontent.com/u/59150487?s=460&v=4)](https://github.com/JessBrownell) | [![](https://avatars3.githubusercontent.com/u/20142047?s=460&v=4)](https://github.com/jasonexus) | [![](https://avatars2.githubusercontent.com/u/60719924?s=460&v=4)](https://github.com/crazyloco4) | [![](https://avatars0.githubusercontent.com/u/59236774?s=460&v=4)](https://github.com/deadpools-besty) | [![](https://avatars1.githubusercontent.com/u/44715881?s=460&v=4)](https://github.com/KeshineeM) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | reillykeele | jessbrownell | jasonexus | crazyloco4 | deadpools-besty | keshineem |
