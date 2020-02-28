@@ -1,4 +1,4 @@
-An Issue for each user story has been created to highlighting a specific requirement and are labelled with story points and risk levels. These Issues have been labelled as _Requirements_.
+An [Issue](https://github.com/CMPUT301W20T07/arrival/projects/1) for each user story has been created to highlighting a specific requirement and are labelled with story points and risk levels. These Issues have been labelled as _Requirements_.
 
 ### Requests
 * US 01.01.01: As a rider, I want to request rides between two locations.
