@@ -18,3 +18,8 @@ __Clarifications:__
 
 __TA Feedback:__
 
+
+### [February 26](https://github.com/CMPUT301W20T07/arrival/wiki/February-26-Scrum-Minutes)
+### [March 4](https://github.com/CMPUT301W20T07/arrival/wiki/March-4-Scrum-Minutes)
+### [March 11](https://github.com/CMPUT301W20T07/arrival/wiki/March-11-Scrum-Minutes)
+
