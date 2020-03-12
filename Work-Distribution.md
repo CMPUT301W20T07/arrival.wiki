@@ -38,7 +38,8 @@ UI Screens
 - Created a splash screen with our discussed upon logo and design
 
 Login
--Worked on the login screens design and setup
+- Worked on the login screens design
+- Set up the login screens
 
 ### Nana Andoh
 
