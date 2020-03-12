@@ -12,3 +12,9 @@ Welcome to the Arrival wiki!
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T07/arrival/wiki/UI-and-Storyboards)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T07/arrival/wiki/Object-Oriented-Analysis)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T07/arrival/wiki/Glossary)
+
+
+### Project Part 2 Deliverables
+*[Updated Product Backlog](https://github.com/CMPUT301W20T07/arrival/wiki/Product-Backlog)
+[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T07/arrival/wiki/UI-and-Storyboards)
+[Spring Planning and Reviews]
