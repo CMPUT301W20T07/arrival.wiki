@@ -33,7 +33,13 @@ Ride Request
 ### Keshinee Moonian
 
 ### Jason Branch-Allen
- 
+
+UI Screens
+- Created a splash screen with our discussed upon logo and design
+
+Login
+-Worked on the login screens design and setup
+
 ### Nana Andoh
 
 ### Sirak Radaa
