@@ -14,7 +14,7 @@ __What's Everyone Working On:__
 
 __Goals for Next Meeting:__
 
-*Get basic functionality of each person's individual task working
+* Get basic functionality of each person's individual task working
 
 __General Comments:__
 
