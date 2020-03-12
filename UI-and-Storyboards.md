@@ -1,3 +1,5 @@
+# Project Part 2:
+
 [![UI Mockup v1.0.0](https://drive.google.com/uc?export=view&id=1-6ccXLBfPdJWfDQb4a-BWbp97Z-IOWkQ)](https://drive.google.com/file/d/1-6ccXLBfPdJWfDQb4a-BWbp97Z-IOWkQ/view?usp=sharing)
 
 * **Sign In Screen:** If the user is not already logged in to an account, the app will open to this screen, allowing the user to create a new account by signing up, or log into an existing account. 
@@ -18,3 +20,5 @@
 * **Generate QR Code:** After pressing 'Pay Now' the app will generate and display a QR code to be scanned for payment. 
 * **Scan QR Code:** After pressing 'Receive Payment' the app will open the camera to scan the Rider's generated QR code. 
 * **Rate Driver:** Following payment, the rider will be prompted to rate the driver with a thumbs-up or thumbs-down to indicate a positive or negative experience. 
+
+# Project Part 3:
