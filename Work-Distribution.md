@@ -32,6 +32,13 @@ Ride Request
 - Calculated the distance between 2 lat/lon points
 
 ### Keshinee Moonian
+Sign Up Screen
+- Created a general sign up screen before the user chooses if they are a driver or rider
+- Created a dialog screen for user to enter car details if user is a driver
+
+Google Authentication
+- Allowed user to sign up using their google account
+- Allowed user to sign out of their google account
 
 ### Jason Branch-Allen
 
