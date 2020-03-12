@@ -11,7 +11,7 @@ __Individual - Assigned User Stories:__
 * Reilly working on Firebase and LoginActivity
 * Nana working on UI, QR and LoginActivity
 * Jason working on UI
-* Keshinee working on 
+* Keshinee working on LoginActivity
 
 __Goals for Next Meeting:__
 
