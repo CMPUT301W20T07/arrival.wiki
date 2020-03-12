@@ -12,6 +12,7 @@ __What's Everyone Working On:__
 * Nana working on UI and Payments
 * Jason working on UI
 * Keshinee working on LoginActivity
+* Note: Appropriate user stories have been assigned in issues.
 
 __Goals for Next Meeting:__
 
@@ -23,4 +24,8 @@ __General Comments:__
 
 __Clarifications:__
 
+* Split MapActivity into RiderMapActivity and DriverMapActivity to separate the different features required by each user
+
 __TA Feedback:__
+
+* Make sure we are considering potential future issues when we are writing our code such as how we plan to deal with the loss of internet connection
