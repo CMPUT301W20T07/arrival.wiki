@@ -1,0 +1,39 @@
+# Part 3
+
+### Reilly Keele
+
+Request Manager
+- Open new request in Firestore
+- Update requests in Firestore
+- Get request from Firestore
+- Get user history from Firestore
+- Unit testing 
+
+Request Callback Interface
+- Allows Firestore information to be used
+
+Firebase Authentication
+- A little bit, but not a whole lot 
+- Verify and test User email registration
+- User sign out (temporary)
+
+### Jessica Brownell
+
+Rider Map Activity
+- Add pickup or destination location to map by clicking on the map
+- Created SearchViews for searching for locations
+- Used Android geocoder to get search suggestions based on user input
+- Update markers on the map as necessary 
+
+Ride Request
+- Created confirmation fragment for ride requests
+- Calculated a recommended price for the ride and allows the user to change it
+- Calculated the distance between 2 lat/lon points
+
+### Keshinee Moonian
+
+### Jason Branch-Allen
+ 
+### Nana Andoh
+
+## Sirak Radaa
