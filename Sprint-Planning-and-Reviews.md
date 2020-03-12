@@ -5,7 +5,9 @@
 
 ## Meeting Minutes Format
 __Date:__
+
 __Attendees:__
+
 __Individual - Assigned User Stories:__
 __Goals for Next Meeting:__
 __General Comments:__
