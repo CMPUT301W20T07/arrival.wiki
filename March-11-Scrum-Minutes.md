@@ -10,7 +10,7 @@ __What's Everyone Working On:__
 * Sirak working on DriverMaps
 * Reilly working on Firebase and LoginActivity
 * Nana working on UI, QR and LoginActivity
-* Jason working on UI
+* Jason working on UI and driver rating
 * Keshinee working on LoginActivity
 * Note: Appropriate user stories have been assigned in issues. 
 
