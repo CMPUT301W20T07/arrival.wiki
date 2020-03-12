@@ -4,7 +4,7 @@ March 11, 2020
 __Attendees:__
 Jessica Brownell, Reilly Keele, Keshinee Moonian, Jason Branch-Allen, Nana Andoh, Sirak Radaa
 
-__Individual - Assigned User Stories:__
+__What's Everyone Working On:__
 
 * Jessica working on RiderMaps
 * Sirak working on DriverMaps
@@ -12,6 +12,7 @@ __Individual - Assigned User Stories:__
 * Nana working on UI, QR and LoginActivity
 * Jason working on UI
 * Keshinee working on LoginActivity
+* Note: Appropriate user stories have been assigned in issues. 
 
 __Goals for Next Meeting:__
 
@@ -27,7 +28,7 @@ __General Comments:__
 
 __Clarifications:__
 
-* None were needed
+* Checked with Rohan about specifics project part 3 deliverables (He said he would email us a rubric for more clarifications)
 
 __TA Feedback:__
 
