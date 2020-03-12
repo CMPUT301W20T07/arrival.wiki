@@ -1,7 +1,7 @@
 An [Issue](https://github.com/CMPUT301W20T07/arrival/projects/1) for each user story has been created to highlighting a specific requirement and are labelled with story points and risk levels. These Issues have been labelled as _Requirements_.
 
 ### Requests
-* US 01.01.01: As a rider, I want to request rides between two locations.
+* [US 01.01.01](https://github.com/CMPUT301W20T07/arrival/issues/7): As a rider, I want to request rides between two locations.
 * US 01.02.01: As a rider, I want to see current requests I have open.
 * US 01.03.01: As a rider, I want to be notified if my request is accepted.
 * US 01.04.01: As a rider, I want to cancel requests.
