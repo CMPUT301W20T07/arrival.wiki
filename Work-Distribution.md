@@ -24,6 +24,7 @@ Rider Map Activity
 - Created SearchViews for searching for locations
 - Used Android geocoder to get search suggestions based on user input
 - Update markers on the map as necessary 
+- Basic unit testing
 
 Ride Request
 - Created confirmation fragment for ride requests
@@ -51,5 +52,4 @@ General Map Activity
 - Found current users location and centered the map on that area
 
 Driver Map Activity
-- Driver receiving open ride requests from Firebase
 - Driver receiving their current ride information from Firebase
