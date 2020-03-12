@@ -52,4 +52,4 @@ General Map Activity
 - Found current users location and centered the map on that area
 
 Driver Map Activity
-- Driver receiving their current ride information from Firebase
+- Drivers can view a RideRequest details prior to accepting the ride by clicking on the pin
