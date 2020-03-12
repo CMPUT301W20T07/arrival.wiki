@@ -16,5 +16,5 @@ Welcome to the Arrival wiki!
 
 ### Project Part 2 Deliverables
 *[Updated Product Backlog](https://github.com/CMPUT301W20T07/arrival/wiki/Product-Backlog)
-[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T07/arrival/wiki/UI-and-Storyboards)
-[Spring Planning and Reviews]
+*[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T07/arrival/wiki/UI-and-Storyboards)
+* Spring Planning and Reviews
