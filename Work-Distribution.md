@@ -44,3 +44,12 @@ Login
 ### Nana Andoh
 
 ### Sirak Radaa
+
+General Map Activity
+- Initialized the map from Google Maps
+- Setup up user location permission
+- Found current users location and centered the map on that area
+
+Driver Map Activity
+- Driver receiving open ride requests from Firebase
+- Driver receiving their current ride information from Firebase
