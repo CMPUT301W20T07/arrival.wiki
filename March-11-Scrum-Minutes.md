@@ -11,7 +11,7 @@ __What's Everyone Working On:__
 * Reilly working on Firebase and LoginActivity
 * Nana working on UI, QR and LoginActivity
 * Jason working on UI and driver rating
-* Keshinee working on LoginActivity
+* Keshinee working on LoginActivity and UI for Sign Up
 * Note: Appropriate user stories have been assigned in issues. 
 
 __Goals for Next Meeting:__
