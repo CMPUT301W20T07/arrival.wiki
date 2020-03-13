@@ -17,6 +17,11 @@ Firebase Authentication
 - Verify and test User email registration
 - User sign out (temporary)
 
+Rider Map Activity
+- Firebase functionality
+- Maintaining current request
+- Cancelling requests
+
 ### Jessica Brownell
 
 Rider Map Activity
