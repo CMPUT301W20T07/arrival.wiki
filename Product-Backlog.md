@@ -1,4 +1,4 @@
-An [Issue](https://github.com/CMPUT301W20T07/arrival/projects/1) for each user story has been created to highlighting a specific requirement and are labelled with story points and risk levels. These Issues have been labelled as _Requirements_.
+An [Issue](https://github.com/CMPUT301W20T07/arrival/projects/1) for each user story has been created to highlighting a specific requirement and are labelled with story points and risk levels. These Issues have been labelled as _Requirements_. A breakdown of the current status of each user story, as well as decomposed features, can be seen in the Arrival [project](https://github.com/CMPUT301W20T07/arrival/projects/1) board.
 
 ### Requests
 * [US 01.01.01](https://github.com/CMPUT301W20T07/arrival/issues/7): As a rider, I want to request rides between two locations.
