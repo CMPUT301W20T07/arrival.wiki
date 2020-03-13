@@ -40,10 +40,14 @@ Ride Request
 Sign Up Screen
 - Created a general sign up screen before the user chooses if they are a driver or rider
 - Created a dialog screen for user to enter car details if user is a driver
+- Basic Unit Testing
+
+Login Activity
+- Partly worked on signing users in (using google authentication)
 
 Google Authentication 
 
-_(Note: These are only partially functional right now and not tested. Will fix for part 4)_
+_(Note: These are only partially functional right now and not tested. The google sign in button has been removed from the UI for project part 3 since it is not fully functional yet. Will fix for part 4)_
 - Allowed user to sign up using their google account
 - Allowed user to sign out of their google account
 
