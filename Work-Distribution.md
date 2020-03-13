@@ -13,7 +13,6 @@ Request Callback Interface
 - Allows Firestore information to be used
 
 Firebase Authentication
-- A little bit, but not a whole lot 
 - Verify and test User email registration
 - User sign out (temporary)
 
