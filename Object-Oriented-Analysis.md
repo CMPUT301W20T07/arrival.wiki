@@ -1,5 +1,11 @@
+#Project Part 2
+
 ![](https://github.com/CMPUT301W20T07/arrival/blob/master/doc/UML.png)
 
 
 comment:
 Getters, setters, constructors and deconstructors are not included in the UML but are implied.
+
+#Project Part 3
+
+![](https://github.com/CMPUT301W20T07/arrival/blob/mapsV2/doc/part3UMLDiagram.png)
