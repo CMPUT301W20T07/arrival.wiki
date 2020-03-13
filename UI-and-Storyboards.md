@@ -22,3 +22,5 @@
 * **Rate Driver:** Following payment, the rider will be prompted to rate the driver with a thumbs-up or thumbs-down to indicate a positive or negative experience. 
 
 # Project Part 3:
+
+We are still working towards the UI design shown above. Our main goal for this project part was getting a functional app together and we will refine our design for project part 4. 
