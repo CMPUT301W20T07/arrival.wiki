@@ -36,7 +36,7 @@ Sign Up Screen
 - Created a general sign up screen before the user chooses if they are a driver or rider
 - Created a dialog screen for user to enter car details if user is a driver
 
-Google Authentication
+Google Authentication (Note: these are only partially functional right now and will be fully implemented for part 4)
 - Allowed user to sign up using their google account
 - Allowed user to sign out of their google account
 
