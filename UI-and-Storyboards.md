@@ -23,4 +23,6 @@
 
 # Project Part 3:
 
+[![UI_Mockup_v2.0.0](https://drive.google.com/file/d/1pDyT6zwBzadwHTVZPCyUsvdVpuXqFvOb/view)](https://drive.google.com/file/d/1pDyT6zwBzadwHTVZPCyUsvdVpuXqFvOb/view?usp=sharing)
+
 We are still working towards the UI design shown above. Our main goal for this project part was getting a functional app together and we will refine our design for project part 4. 
