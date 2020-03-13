@@ -51,6 +51,17 @@ Login
 
 ### Nana Andoh
 
+Splash Screen
+- Helped set up the front end of the splash screen
+
+Login and Registration
+- Helped set up the front end of the login
+- Set up the majority of the front and backend for the registration page
+
+Payments
+- Implemented scanning a QR code as a dialog fragment and returning the string that corresponds to it
+- Implemented generating a QR code from a string that can be displayed to the driver
+
 ### Sirak Radaa
 
 General Map Activity
