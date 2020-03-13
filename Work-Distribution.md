@@ -38,7 +38,7 @@ Sign Up Screen
 
 Google Authentication 
 
-(Note: These are only partially functional right now and not tested. Will fix for part 4)
+_(Note: These are only partially functional right now and not tested. Will fix for part 4)_
 - Allowed user to sign up using their google account
 - Allowed user to sign out of their google account
 
