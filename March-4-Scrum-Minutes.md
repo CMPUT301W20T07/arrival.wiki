@@ -11,7 +11,7 @@ __What's Everyone Working On:__
 * Reilly working on Firebase
 * Nana working on UI and Payments
 * Jason working on UI
-* Keshinee working on LoginActivity
+* Keshinee working on LoginActivity and UI
 * Note: Appropriate user stories have been assigned in issues.
 
 __Goals for Next Meeting:__
