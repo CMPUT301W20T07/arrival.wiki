@@ -27,6 +27,7 @@ Rider Map Activity
 - Add pickup or destination location to map by clicking on the map
 - Created SearchViews for searching for locations
 - Used Android geocoder to get search suggestions based on user input
+- Added markers to the map based on the geocoder and search results
 - Update markers on the map as necessary 
 - Basic unit testing
 
