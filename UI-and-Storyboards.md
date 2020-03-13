@@ -25,4 +25,4 @@
 
 [![UI_Mockup_v2.0.0](https://drive.google.com/file/d/1pDyT6zwBzadwHTVZPCyUsvdVpuXqFvOb/view)](https://drive.google.com/file/d/1pDyT6zwBzadwHTVZPCyUsvdVpuXqFvOb/view?usp=sharing)
 
-We are still working towards the UI design shown above. Our main goal for this project part was getting a functional app together and we will refine our design for project part 4. 
+We are still working towards the UI design shown above. Our main goal for this project part was getting a functional app together and we will refine our design for project part 4. The user interface mockup seen above contains features that have been added to the application as well as features that are currently a work in progress. Majority of what is seen above is functionally working.
