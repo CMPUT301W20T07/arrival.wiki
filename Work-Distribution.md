@@ -14,9 +14,9 @@ Request Callback Interface
 
 Firebase Authentication
 - Verify and test User email registration
-- User sign out (temporary)
+- User sign out
 
-Rider Map Activity
+Rider/Driver Map Activity
 - Firebase functionality
 - Maintaining current request
 - Cancelling requests
