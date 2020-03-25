@@ -27,6 +27,18 @@ Define any special terminology in the application domain (i.e., not programming 
 2. Lyft [[Android|https://play.google.com/store/apps/details?id=me.lyft.android&hl=en]] | [[IOS|https://apps.apple.com/ca/app/lyft/id529379082]]
 3. TappCar [[Android|https://play.google.com/store/apps/details?id=com.digitalfractal.app&hl=en]] | [[IOS|https://apps.apple.com/ca/app/tappcar/id1420618561]]
 
+### Citations:
+
+1. Name: Juned Mughal 
+   
+   Title: Generate QR code in android using Zxing library in Android Studio example tutorial 
+   
+   Link: https://www.android-examples.com/generate-qr-code-in-android-using-zxing-library-in-android-studio/
+
+2. Mạnh Hoàng Huynh (https://stackoverflow.com/users/4796198/m%e1%ba%a1nh-ho%c3%a0ng-huynh). "Wait Firebase async retrieve data in          Android" (https://stackoverflow.com/a/40099900/12770464) Stack Overflow
+
+
+
 ### License 
 Copyright (c) 2020 CMPUT301W20T07
 
