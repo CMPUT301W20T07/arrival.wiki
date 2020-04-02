@@ -82,3 +82,10 @@ General Map Activity
 
 Driver Map Activity
 - Drivers can view a RideRequest details prior to accepting the ride by clicking on the pin
+
+# Part 3
+
+### Reilly Keele
+### Jessica Brownell
+
+
