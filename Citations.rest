@@ -129,3 +129,12 @@
 
     Resource Location: https://www.youtube.com/watch?v=x_juFIQeTgI
 
+14. 
+
+    Line: 147-149 LoginActivity.java, 74 ForgotPasswordDialog.java
+
+    Entity: StackOverflow post by Sahil Patel (https://stackoverflow.com/users/2164832/sahil-patel)
+
+    Resource Title: "vibration of Edittext in android"
+
+    Resource Location: https://stackoverflow.com/questions/15401658/vibration-of-edittext-in-android
