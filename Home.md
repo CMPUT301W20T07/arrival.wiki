@@ -5,6 +5,7 @@ Welcome to the Arrival wiki!
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Reilly Keele | Jessica Brownell| Jason Branch-Allen| Sirak Radaa| Nana Andoh | Keshinee Moonian|
 
+[Project Problem Description](https://github.com/CMPUT301W20T07/arrival/wiki/Project-Problem-Description)
 
 
 ### Project Part 2 Deliverables
