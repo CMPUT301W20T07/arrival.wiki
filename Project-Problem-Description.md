@@ -8,6 +8,7 @@ We want a mobile application that allows drivers to search for open and recent r
 **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
 
 **### Requests**
+
 US 01.01.01
 As a rider, I want to request rides between two locations.
 US 01.02.01
