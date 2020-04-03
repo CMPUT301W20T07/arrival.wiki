@@ -29,4 +29,4 @@ We are still working towards the UI design shown above. Our main goal for this p
 
 # Project Part 4:
 
-[![UI Mockup v3.0.0]https://drive.google.com/uc?export=view&id=1AhwgoOkwhGFqHfPtoqnALkSPntNlcYXa)](https://drive.google.com/file/d/1AhwgoOkwhGFqHfPtoqnALkSPntNlcYXa/view?usp=sharing)
+[![UI Mockup v3.0.0](https://drive.google.com/uc?export=view&id=1AhwgoOkwhGFqHfPtoqnALkSPntNlcYXa)](https://drive.google.com/file/d/1AhwgoOkwhGFqHfPtoqnALkSPntNlcYXa/view?usp=sharing)
