@@ -80,7 +80,7 @@ Resource Location: https://www.youtube.com/watch?v=hKGLCdSEi9Y&t=704s
 
 9. 
 
-Line: LognActivityTest.java
+Line: LoginActivityTest.java
 
 Entity: Youtube video by Learn Share Anything Anyone (https://www.youtube.com/channel/UClq3QxwbzVVoTdyccHla0-g)
 
