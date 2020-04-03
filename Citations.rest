@@ -1,5 +1,6 @@
 1. 
 
+
     Line: DriverMapActivity, RiderMapActivity
 
     Entity: Android Examples article by Juned Mughal (https://www.android-examples.com/author/junedmughal/)
