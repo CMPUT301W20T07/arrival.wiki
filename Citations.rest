@@ -88,3 +88,14 @@
     Resource Title: "Android app development for beginners - 26 - Android - Unit test for Activity - Activity Test Rule"
 
     Resource Location: https://www.youtube.com/watch?v=_TR6QcRozAg
+
+10. 
+
+    Line: RiderMapActivity.java, DriverMapActivity.java, driver_map_activity.xml,rider_map_activity.xml
+
+    Entity: Youtube video by Coding In Flow (https://www.youtube.com/watch?v=fGcMLu1GJEc)
+
+    Resource Title: "Navigation Drawer with Fragments Part 1 - MENU AND ACTIVITY THEME - Android Studio Tutorial"
+
+    Resource Location: https://www.youtube.com/watch?v=fGcMLu1GJEc
+
