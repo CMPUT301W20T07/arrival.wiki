@@ -146,6 +146,12 @@ README
 - Added images to the README and made minor changes to the look of the README.
 
 ### Nana Andoh
+- Added ride history page for both rider and drivers to see
+- Redid delete account code to fix deleting picture bug
+- Added user profile pictures
+- Allowed users to edit contact info
+- Finalized design on view driver profile dialog
+- Optimized account manager code
 ### Sirak Radaa
 DriverMapActivity
 - Get current request after terminating and reinstalling app.
