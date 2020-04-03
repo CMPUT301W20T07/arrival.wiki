@@ -15,7 +15,7 @@ Getters, setters, constructors and deconstructors are not included in the UML bu
 
 # Project Part 4
 
-![](https://github.com/CMPUT301W20T07/arrival/blob/Development/doc/part4UMLDiagram.png)
+![](https://github.com/CMPUT301W20T07/arrival/blob/fix-notifications/doc/part4UMLDiagramFinal.png)
 
 comment:
 Getters, setters, constructors and deconstructors are not included in the UML but are implied.
