@@ -91,7 +91,7 @@
 
 10. 
 
-    Line: RiderMapActivity.java, DriverMapActivity.java, driver_map_activity.xml,rider_map_activity.xml
+    Line: RiderMapActivity.java, DriverMapActivity.java, driver_map_activity.xml,rider_map_activity.xml, navigation_drawer_driver.xml, navigation_drawer.xml
 
     Entity: Youtube video by Coding In Flow (https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA)
 
@@ -118,4 +118,14 @@
     Resource Title: "How to check edittext's text is email address or not?"
 
     Resource Location: https://stackoverflow.com/questions/6119722/how-to-check-edittexts-text-is-email-address-or-not
+
+13. 
+
+    Line: RiderMapActivity.java and DriverMapActivity.java, rider_bottom_sheet.xml, driver_bottom_sheet.xml
+
+    Entity: Youtube video by Coding In Flow (https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA)
+
+    Resource Title: "Persistent Bottom Sheet - Android Studio Tutorial"
+
+    Resource Location: https://www.youtube.com/watch?v=x_juFIQeTgI
 
