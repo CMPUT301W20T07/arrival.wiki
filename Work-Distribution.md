@@ -127,6 +127,24 @@ Wiki:
 - Added Project Problem Description
 
 ### Jason Branch-Allen
+RiderMapActivity/DriverMapActivity
+- Added persistent bottom sheet at the bottom of the activity.
+- Reorganized map layout.
+- Added navigation drawer with Ride History Button and Sign out button.
+- Added a custom font in the bottom sheet, custom buttons, and reorganized edit texts with driver location and rider location.
+
+LoginActivity
+- Added forgot password dialog.
+- Implemented custom "Forgot Password" template from Firebase.
+- Added animations on empty email and password input.
+
+General
+- Cleaned up the UI overall.
+- Updated the UI mockup and storyboard sequences.
+
+README
+- Added images to the README and made minor changes to the look of the README.
+
 ### Nana Andoh
 ### Sirak Radaa
 DriverMapActivity
