@@ -38,7 +38,8 @@ As a rider, I want to rate a driver for his/her service thumbs up or thumbs down
 US 02.01.01
 As a rider or driver, I want to see the status of a request that I am involved in
 
-**### User profile**
+### **User profile**
+
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
 US 03.02.01
@@ -47,7 +48,8 @@ US 03.03.01
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
 
-**### Searching**
+### **Searching**
+
 US 04.01.01
 As a driver, I want to browse and search for open requests by geo-location.
 
