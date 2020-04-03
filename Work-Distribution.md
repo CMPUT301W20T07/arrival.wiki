@@ -96,6 +96,17 @@ Request Status
 Retrieving User Requests
 
 ### Jessica Brownell
+Notifications
+- Implemented an HTTP protocol to send notifications over the server
+- Created Notifications objects
+- Set up FirebaseMessaging with Firebase
+- Extracted tokens from user's devices to send notifications to specific devices
+
+Driver Details
+- Allows riders to view their current driver's details by clicking on a button
+
+Travis CI
+- Set up Travis CI to allow automatic testing
 
 ### Keshinee Moonian
 
