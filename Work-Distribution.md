@@ -100,21 +100,20 @@ Retrieving User Requests
 ### Keshinee Moonian
 
 Driver Profile/Details:
-Allow rider to view driver profile (front end - Created UI for driver profile (alert dialog) and back end)
+- Allow rider to view driver profile (front end - Created UI for driver profile (alert dialog) and back end)
 
 Contact driver:
-
-Allow rider to phone driver directly from the app
+- Allow rider to phone driver directly from the app
 
 Login:
-Created unit test for launching registration activity from login activity
+- Created unit test for launching registration activity from login activity
 
 README:
-Worked on README
+- Worked on README
 
 Wiki:
-Worked on Wiki
-Added Project Problem Description
+- Worked on Wiki
+- Added Project Problem Description
 
 ### Jason Branch-Allen
 ### Nana Andoh
