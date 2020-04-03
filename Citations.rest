@@ -30,7 +30,7 @@
 
 4. 
 
-    Line: 540, 649, and 660 DriverMapActivity.java
+    Line: 535, 648, and 659 DriverMapActivity.java
 
     Entity: Stackoverflow post by virsir (https://stackoverflow.com/users/238061/virsir)
 
@@ -40,7 +40,7 @@
 
 5. 
 
-    Line: 213-235 AcceptRequestConfFrag.java, 726-748 DriverMapActivity.java, 120-142 RideRequestConfFrag.java 
+    Line: 213-235 AcceptRequestConfFrag.java, 727-749 DriverMapActivity.java, 120-142 RideRequestConfFrag.java 
 
     Entity: geeksforgeeks article by Twinkle Bajaj (https://auth.geeksforgeeks.org/user/Twinkl%20Bajaj/articles)
 
