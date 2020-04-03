@@ -30,3 +30,5 @@ We are still working towards the UI design shown above. Our main goal for this p
 # Project Part 4:
 
 [![UI Mockup v3.0.0](https://drive.google.com/uc?export=view&id=1AhwgoOkwhGFqHfPtoqnALkSPntNlcYXa)](https://drive.google.com/file/d/1AhwgoOkwhGFqHfPtoqnALkSPntNlcYXa/view?usp=sharing)
+
+There were subtle modifications and tweaks made in Project Part 4 that differ from the original UI design, however the new changes are more functional, more clear, and flow more succinctly than before. The design overall has been redesigned compared to Project Part 3 with many new features implemented since then. 
