@@ -105,7 +105,7 @@ Driver Profile/Details:
 Contact driver:
 - Allow rider to phone driver directly from the app
 
-Login:
+Unit Test:
 - Created unit test for launching registration activity from login activity
 
 README:
