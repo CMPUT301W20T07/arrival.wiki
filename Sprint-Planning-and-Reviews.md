@@ -1,4 +1,3 @@
-# Project Part 3:
 
 ## Sprint Meeting Plan
 One weekly sprint meeting to take place during the lab (Wednesdays) as well as constant communication through group chats to keep up to date with the project and address issues from the sprint meeting. Extra meetings will be scheduled as needed at an agreed-upon time. 
@@ -25,9 +24,9 @@ __TA Feedback:__
 #### [March 4](https://github.com/CMPUT301W20T07/arrival/wiki/March-4-Scrum-Minutes)
 #### [March 11](https://github.com/CMPUT301W20T07/arrival/wiki/March-11-Scrum-Minutes)
 
-## Meetings Project Part 3
+## Meetings Project Part 4
 #### [March 17](https://github.com/CMPUT301W20T07/arrival/wiki/March-17-Scrum-Minutes)
-#### [March 18](https://github.com/CMPUT301W20T07/arrival/wiki/March-18-Scrum-Meeting)
+#### [March 18](https://github.com/CMPUT301W20T07/arrival/wiki/March-18-Scrum-Minutes)
 #### [March 25](https://github.com/CMPUT301W20T07/arrival/wiki/March-25-Scrum-Minutes)
 #### [March 29](https://github.com/CMPUT301W20T07/arrival/wiki/March-29-Scrum-Minutes)
 #### [April 1](https://github.com/CMPUT301W20T07/arrival/wiki/April-1-Scrum)
