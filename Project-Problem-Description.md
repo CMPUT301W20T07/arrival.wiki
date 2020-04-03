@@ -4,7 +4,7 @@ We want a mobile application that allows drivers to search for open and recent r
 
 **Needs in (Partial) User Story Form**<br>
 **User needs are expressed in the form of partial user stories:**<br>
-**As a <<role>>, I want <goal>.**<br>
+**As a <role>, I want <goal>.**<br>
 **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
 
 **### Requests**
