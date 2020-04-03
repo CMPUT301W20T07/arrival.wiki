@@ -16,15 +16,15 @@ __What's Everyone Working On:__
 
 __Goals for Next Meeting:__
 
-* 
+* Get the UI more updated to match our drawings
 
 __General Comments:__
 
-* 
+* Now that everything is online make sure we are communicating really well online
 __Clarifications:__
 
-* 
+* None were needed
 
 __TA Feedback:__
 
-* 
+* Just make sure we are keeping up with communication since we aren't seeing each other every week now
