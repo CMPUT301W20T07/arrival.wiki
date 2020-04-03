@@ -50,8 +50,8 @@
 
 6. 
 
-    Line: 119-133 DriverProfileScreenActivity.java, 130-145 RegistrationActivity.java, 
-105-120 RiderProfileScreenActivity.java
+    Line: 119-133 DriverProfileScreenActivity.java, 130-145 RegistrationActivity.java,
+    105-120 RiderProfileScreenActivity.java
 
     Entity: demonuts article by EDITORIAL TEAM (https://demonuts.com/author/editorial-team/)
 
