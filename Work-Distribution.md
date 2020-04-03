@@ -1,7 +1,6 @@
 # Part 3
 
 ### Reilly Keele
-
 Request Manager
 - Open new request in Firestore
 - Update requests in Firestore
@@ -86,6 +85,12 @@ Driver Map Activity
 # Part 4
 
 ### Reilly Keele
+Driver Ratings
+- Rider "Rate Driver" DialogFragment
+- Driver "Reviews" Fragment
+Auto-Refresh Runtime Handler
+Request Status
+Retrieving User Requests
 ### Jessica Brownell
 ### Keshinee Moonian
 ### Jason Branch-Allen
