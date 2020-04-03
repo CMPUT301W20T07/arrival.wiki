@@ -88,9 +88,13 @@ Driver Map Activity
 Driver Ratings
 - Rider "Rate Driver" DialogFragment
 - Driver "Reviews" Fragment
+
 Auto-Refresh Runtime Handler
+
 Request Status
+
 Retrieving User Requests
+
 ### Jessica Brownell
 ### Keshinee Moonian
 ### Jason Branch-Allen
