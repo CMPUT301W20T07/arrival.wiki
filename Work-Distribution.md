@@ -118,4 +118,13 @@ Wiki:
 ### Jason Branch-Allen
 ### Nana Andoh
 ### Sirak Radaa
+DriverMapActivity
+- Get current request after terminating and reinstalling app.
+- Ride status
+- Search by location
+- Fixed permissions crash
+
+RiderMapActivity
+- Added request details
+
 
