@@ -25,5 +25,5 @@ Welcome to the Arrival wiki!
 * [Updated Product Backlog](https://github.com/CMPUT301W20T07/arrival/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T07/arrival/wiki/UI-and-Storyboards#project-part-4)
 * [Spring Planning and Reviews]
-* [Work Distribution](https://github.com/CMPUT301W20T07/arrival/wiki/Work-Distribution)
+* [Work Distribution](https://github.com/CMPUT301W20T07/arrival/wiki/Work-Distribution#part-4)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T07/arrival/wiki/Object-Oriented-Analysis)
