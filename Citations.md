@@ -1,7 +1,7 @@
+
 1. 
 
     Line: DriverMapActivity, RiderMapActivity
-
     Entity: Android Examples article by Juned Mughal (https://www.android-examples.com/author/junedmughal/)
 
     Resource Title: "Generate QR code in android using Zxing library in Android Studio example tutorial"
