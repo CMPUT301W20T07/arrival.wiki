@@ -93,9 +93,29 @@
 
     Line: RiderMapActivity.java, DriverMapActivity.java, driver_map_activity.xml,rider_map_activity.xml
 
-    Entity: Youtube video by Coding In Flow (https://www.youtube.com/watch?v=fGcMLu1GJEc)
+    Entity: Youtube video by Coding In Flow (https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA)
 
     Resource Title: "Navigation Drawer with Fragments Part 1 - MENU AND ACTIVITY THEME - Android Studio Tutorial"
 
     Resource Location: https://www.youtube.com/watch?v=fGcMLu1GJEc
+
+11. 
+
+    Line: ForgotPasswordDialog.java, forgot_password_dialog.xml
+
+    Entity: Article by Alexander Schaefer (https://medium.com/alexander-schaefer)
+
+    Resource Title: "Implementing the new Material Design Full-Screen Dialog for Android"
+
+    Resource Location: https://medium.com/alexander-schaefer/implementing-the-new-material-design-full-screen-dialog-for-android-e9dcc712cb38
+
+12. 
+
+    Line: 137-139 ForgotPasswordDialog.java
+
+    Entity: StackOverflow post by Dipak Keshariya (https://stackoverflow.com/users/1466188/dipak-keshariya)
+
+    Resource Title: "How to check edittext's text is email address or not?"
+
+    Resource Location: https://stackoverflow.com/questions/6119722/how-to-check-edittexts-text-is-email-address-or-not
 
