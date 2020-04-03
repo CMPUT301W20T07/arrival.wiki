@@ -29,4 +29,4 @@ Welcome to the Arrival wiki!
 * [Work Distribution](https://github.com/CMPUT301W20T07/arrival/wiki/Work-Distribution#part-4)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T07/arrival/wiki/Object-Oriented-Analysis#project-part-4)
 * [Citations](https://github.com/CMPUT301W20T07/arrival/wiki/Citations)
-* [Javadocs]
+* [Javadocs](https://github.com/CMPUT301W20T07/arrival/tree/master/doc/javadoc)
